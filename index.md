@@ -1,12 +1,8 @@
 ---
 layout: splash
 permalink: /
-title: "***Michael Shawn Lockwood — Software Engineering, Data Engineering & DBA Portfolio***"
-excerpt: "My mission is to restore and preserve agency for small enterprises by building enterprise-class, data-driven software that adapts to how SMBs choose to operate.
-
-The software provides complete, usable structures without prescribing them, encoding assumptions, or presenting any single business model as a universal truth.
-
-Instead, it affords businesses authority to define and evolve their own structures and workflows, without requiring them to design a system from scratch or conform to embedded assumptions."
+title: "***Michael Shawn Lockwood — Data Platform Engineer & Application Database Developer***"
+excerpt: "I build modern, data-centric application and data platforms that combine workflow orchestration, operational control, secure multi-tenant architecture, and data administration. My most recent platform combines React and TypeScript, ASP.NET and C#, PostgreSQL, HashiCorp Vault, MinIO, and TLS-secured internal services. I designed and implemented per-tenant database isolation using Vault-managed connection secrets, along with server-side rendering, PDF generation, and automated workflows driven by React Flow and JSON-based models. I independently designed and built the platform, using AI as an engineering aid while personally directing the architecture, reviewing the code, testing the behavior, and validating every production-facing decision."
 classes: wide-center-page
 header:
   overlay_color: "#000" 
