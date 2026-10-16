@@ -16,9 +16,6 @@ header:
     - label: "Project Roadmap"
       url: /about/#project-roadmap
       class: "btn"
-    - label: "Résumé (PDF)"
-      url: /assets/docs/MichaelLockwood-Resume.pdf
-      class: "btn"
 ---
 
 {% include home.html %}

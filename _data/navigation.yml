@@ -7,8 +7,6 @@ main:
     url: /about/#skills
   - title: "Project Roadmap"
     url: /about/#project-roadmap
-  - title: "Résumés"
-    url: /about/#resume
   - title: "Blog"
     url: /blog/
   - title: "Contact"
