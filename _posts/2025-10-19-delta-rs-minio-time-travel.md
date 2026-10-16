@@ -81,7 +81,7 @@ _Setting the Stage_
 
   - MinIO bucket (`nyctaxi-pipeline`) over HTTPS for AWS S3 Blob Storage emulation
   - Azurite bucket (`nyctaxi`) over HTTPS for Azure Blob Storage emulation  
-  - Databricks SQL (DBX SQL) for validation of versioned reads  
+  - Databricks SQL for validation of versioned reads  
 {: .indent-lg .fly-in .fly-in-delay-3}
 
 - Mention the dataset (NYC Taxi, reduced Parquet samples) and Delta folder structure (`data_in`, `data_out`, `delta`, `snapshots`).  
