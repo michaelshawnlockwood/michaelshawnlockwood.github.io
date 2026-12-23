@@ -20,14 +20,14 @@ scripts: /assets/js/hero-carousel.js
 
 <a id="toc" class="visually-hidden"></a>
 
-{% include hero-carousel.html data="carousel" %}  
-
 {% capture intro_splash %}
 Professional Manifesto
 {: .md-h1-tt-intro}
 {% endcapture %}
 
 {% include manifesto-grid.html %}
+
+{% include hero-carousel.html data="carousel" %}  
 
 {% include splash.html %}  
 

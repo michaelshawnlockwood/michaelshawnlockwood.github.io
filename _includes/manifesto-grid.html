@@ -1,4 +1,26 @@
 <div class="manifesto-grid">
+  <div class="manifesto-block engineering c1">
+    {% capture data_engineering %}{% include data-engineering.md %}{% endcapture %}
+    {{ data_engineering | markdownify }}
+  </div>
+
+  <div class="manifesto-block architecture c2">
+    {% capture application_architecture %}{% include application-architecture.md %}{% endcapture %}
+    {{ application_architecture | markdownify }}
+  </div>
+
+  <div class="manifesto-block ai c3">
+    {% capture ai_engineering %}{% include ai-engineering.md %}{% endcapture %}
+    {{ ai_engineering | markdownify }}
+  </div>
+
+  <div class="manifesto-block development c4">
+    {% capture application_development %}{% include application-development.md %}{% endcapture %}
+    {{ application_development | markdownify }}
+  </div>
+</div>
+
+<div class="manifesto-grid">
   <div class="manifesto-block lab c1">
     {% capture lab %}{% include manifesto-lab.md %}{% endcapture %}
     {{ lab | markdownify }}
