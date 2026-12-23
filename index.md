@@ -1,8 +1,8 @@
 ---
 layout: splash
 permalink: /
-title: "***Michael Shawn Lockwood — Data Platform Engineer & Application Database Developer***"
-excerpt: "***I build modern data pipelines, data-centric applications, and data platforms that connect data sources to user applications, workflow orchestration, operational control, and secure multi-tenant architecture. My most recent data-centric application combines Databricks Lakehouse, Lakebase, React, Python, and PostgreSQL.***"
+title: "***Michael Shawn Lockwood — Data Engineer ∧ Software Architect ∧ AI Enthusiast***"
+excerpt: "***I build modern data pipelines and AI-integrated, data-centric applications that connect diverse data sources with user-facing applications, workflow orchestration, and operational controls within secure, multi-tenant architectures. My most recent project brings together Databricks Lakehouse, dbt-powered data pipelines, React.js, and Databricks Genie to deliver governed, AI-enabled analytics.***"
 classes: wide-center-page
 header:
   overlay_color: "#000" 
